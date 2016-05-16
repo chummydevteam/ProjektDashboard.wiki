@@ -1,1 +1,1 @@
-Welcome to the ProjektDashboard wiki!
+**ProjektDashboard (dashboard., dashboard.layers)** is a CyanogenMod Theme Engine and BitSyko Layers modification utility. **dashboard. (cmte)** features an on demand **color switcher**, **header swapper**, **header pack importing utility (with an online download database)**, **theme debugging** and a cloud **wallpaper downloader**.
