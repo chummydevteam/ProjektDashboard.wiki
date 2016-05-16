@@ -1,4 +1,8 @@
 # DashboardHeaderTemplate
+
+- Template Repo: https://github.com/nicholaschum/DashboardHeaderTemplate
+- Template ZIP: https://github.com/nicholaschum/DashboardHeaderTemplate/blob/master/polyHD_header_pack.zip
+
 ### _Instructions: "header.xml"_
 Make sure you have "header.xml" configured to your liking
 
