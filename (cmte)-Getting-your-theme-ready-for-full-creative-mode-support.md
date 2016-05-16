@@ -1,5 +1,7 @@
 ## Main Commons Tweaks
 
+- So how does this all work? If you are an experienced themer, by now you should know that there is something called a commons framework that allows themers to have a unified package to call from, without repeating values. For example, you can call a value @*common:color/theme_color, from a package like com.android.systemui, and it can also be called from any other package. To set your theme up with dashboard, you must have these values in a values-v1 folder in /assets/overlays/common/res/values-v1/ in any file, as dashboard will use a higher level API to override your values.
+
 	<!--Framework Modifications-->
 
 		<color name="creative_mode_accent">@android:color/white</color>
@@ -26,3 +28,6 @@
 		<color name="creative_mode_qs_icon_color_disabled">#4dffffff</color>
 		<color name="creative_mode_qs_tile_text">@android:color/white</color>
 		<color name="creative_mode_notification_background">#e6212021</color>
+
+## Framework Tweaks
+
