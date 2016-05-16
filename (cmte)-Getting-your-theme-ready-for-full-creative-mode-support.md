@@ -14,6 +14,7 @@
 		<color name="creative_mode_dialog_color_dark">#bf000000</color>
 		<color name="creative_mode_dialog_color_light">#bfeeeeee</color>
 		<color name="creative_mode_main_color">#ff212021</color>
+                <color name="creative_mode_main_color_dark">#ff212021</color>
 		<color name="creative_mode_notification_primary">#ffffffff</color>
 		<color name="creative_mode_notification_secondary">#ffaeaeae</color>
 		<color name="creative_mode_ripple">#4a777777</color>
@@ -33,3 +34,26 @@
 
 ## Framework Tweaks
 
+You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/android/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
+
+Please note, main_color and main_color_dark are your actionbar colors, colorPrimary and colorPrimaryDark, respectfully.
+
+		<color name="creative_mode_main_color">#ff212021</color>
+                <color name="creative_mode_main_color_dark">#ff212021</color>
+
+
+## Settings Tweaks
+
+You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/com.android.settings/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
+
+Please note that if you want to add support for tintable Settings icon colors, you must structure EACH drawable in this way (e.g. ic_settings_storage.png from the normal AOSP system) -> ic_settings_storage.xml -> ic_settings_storage_your_name.png so the XML will take priority with the tint.
+
+A normal tinted icon would look like this:
+
+    <?xml version="1.0" encoding="utf-8"?>
+    <bitmap
+        xmlns:android="http://schemas.android.com/apk/res/android"
+        android:src="@drawable/ic_settings_storage_cdt"
+        android:tint="@*common:color/creative_mode_settings_icon_tint"/>
+
+So you can see that the tint is overriding the ic_settings_storage_cdt drawable. Again, if your design is something like JayRod's BSC with Chrome accents and you don't want Settings icons to be tinted, that's perfectly fine, if the user picks a tint color, it won't break the theme in any way once it is built.
