@@ -71,7 +71,7 @@ You can take a look at how things are referenced here (https://github.com/nichol
 
 - All you have to do is create a duplicate overlay for e.g. com.google.android.apps.plus, and add Theme Ready tweaks into the duplicated overlay folder, then name it accordingly to the list above, for example, themable.google.plus.
 
-#### Supported Theme Ready Gapps by TBO @daveyannihilation, @djdarkknight96, @Train88
+#### Supported Theme Ready Gapps by TBO developers; @daveyannihilation, @djdarkknight96, @Train88
 - Google Plus (themable.google.plus)
 - Google App (themable.google.app)
 - Gmail (themable.gmail)
