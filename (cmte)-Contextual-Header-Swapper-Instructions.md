@@ -11,6 +11,6 @@
 - After that, it is REQUIRED to do a soft reboot. 
 - If after soft rebooting you don't get anything changed, do it again with AUTOCLEAR SYSTEMUI CACHE on the theme enabled and soft reboot (at most twice). 
 
-## Color Switcher Disclaimer
+## Contextual Header Swapper Disclaimer
 - If you are looking to edit someone else's theme (non-cdt), make sure you know the package identifier of the third party theme e.g. "com.kohlewrrk.radius" and select it in the spinner. You get options for image selection and cropping.
 - This will hardcode your drawables into the base apk, and you can patch up another theme apk if you want for example another version of Radius with Arcus. This process does not have to be repeated unless you update your theme.
