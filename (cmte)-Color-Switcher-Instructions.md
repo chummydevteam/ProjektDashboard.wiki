@@ -1,4 +1,4 @@
-### _Instructions: Color Switcher (cdt themes ONLY)_
+## _Instructions: Color Switcher
 - The first time using the switcher it is recommended to NOT clear your Theme Cache. 
 - After picking a color and seeing my lame pickup lines, restart SystemUI on a cdt theme applied.
 
