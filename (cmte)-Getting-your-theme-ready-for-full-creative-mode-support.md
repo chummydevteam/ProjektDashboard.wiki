@@ -6,7 +6,7 @@
 * [Adding Theme Ready Overlays in conjunction with Stock Overlays](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Getting-your-theme-ready-for-full-creative-mode-support#adding-theme-ready-google-apps-support-within-your-theme)
 
 
-## Main Commons Tweaks
+## Important Commons Tweaks
 
 - So how does this all work? If you are an experienced themer, by now you should know that there is something called a commons framework that allows themers to have a unified package to call from, without repeating values. For example, you can call a value @*common:color/theme_color, from a package like com.android.systemui, and it can also be called from any other package. To set your theme up with dashboard, you must have these values in a values-v1 folder in /assets/overlays/common/res/values-v1/ in any file, as dashboard will use a higher level API to override your values.
 
