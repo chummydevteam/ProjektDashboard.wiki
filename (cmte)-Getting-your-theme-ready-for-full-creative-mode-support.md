@@ -14,7 +14,7 @@
 		<color name="creative_mode_dialog_color_dark">#bf000000</color>
 		<color name="creative_mode_dialog_color_light">#bfeeeeee</color>
 		<color name="creative_mode_main_color">#ff212021</color>
-                <color name="creative_mode_main_color_dark">#ff212021</color>
+		<color name="creative_mode_main_color_dark">#ff212021</color>
 		<color name="creative_mode_notification_primary">#ffffffff</color>
 		<color name="creative_mode_notification_secondary">#ffaeaeae</color>
 		<color name="creative_mode_ripple">#4a777777</color>
