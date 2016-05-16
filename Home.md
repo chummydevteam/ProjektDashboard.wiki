@@ -1,4 +1,4 @@
-[logo]: http://i.imgur.com/fzK5HKl.jpg
+![](http://i.imgur.com/fzK5HKl.jpg)
 
 **ProjektDashboard (dashboard., dashboard.layers)** is a CyanogenMod Theme Engine and BitSyko Layers modification utility. 
 
