@@ -71,7 +71,7 @@ You can take a look at how things are referenced here (https://github.com/nichol
 
 ## Adding Theme Ready Google Apps Support within your theme
 
-![](http://i.imgur.com/i7mwHav.png)
+![](http://i.imgur.com/DeHUWEd.png)
 
 - All you have to do is create a duplicate overlay for e.g. "com.google.android.apps.plus" (G+), and add Theme Ready tweaks into the duplicated overlay folder, then name it accordingly to the list below, for example, "themable.google.plus".
 
@@ -83,3 +83,5 @@ You can take a look at how things are referenced here (https://github.com/nichol
 - Play Store (themable.vending)
 - Hangouts (themable.hangouts)
 - Google Photos (themable.google.photos)
+
+To begin theming these apps: http://forum.xda-developers.com/android/apps-games/apps-themeable-hangouts-layers-cmte-t3113192
