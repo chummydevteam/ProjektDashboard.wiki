@@ -69,6 +69,8 @@ You can take a look at how things are referenced here (https://github.com/nichol
 
 ## Adding Theme Ready Google Apps Support within your theme
 
+![](http://i.imgur.com/i7mwHav.png)
+
 - All you have to do is create a duplicate overlay for e.g. "com.google.android.apps.plus" (G+), and add Theme Ready tweaks into the duplicated overlay folder, then name it accordingly to the list below, for example, "themable.google.plus".
 
 #### Supported Theme Ready Gapps by TBO developers; @daveyannihilation, @djdarkknight96, @Train88
