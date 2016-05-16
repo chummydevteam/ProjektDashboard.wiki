@@ -11,15 +11,15 @@
 
 * [Home (GitHub Repo)](https://github.com/nicholaschum/ProjektDashboard/)
 * [Getting your theme ready for full creative mode support](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Getting-your-theme-ready-for-full-creative-mode-support)
-* [Color Switcher](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Color-Switcher-Instructions)
-* [Contextual Header Swapper ZIP Creation Instructions](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Contextual-Header-Swapper-Instructions)
-* [Contextual Header Importer (with template)](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Contextual-Header-Importer-Instructions)
+* [Color Switcher Usage Instructions](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Color-Switcher-Instructions)
+* [Contextual Header Swapper Usage Instructions](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Contextual-Header-Swapper-Instructions)
+* [Contextual Header Importer (ZIP Creation Instructions)](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Contextual-Header-Swapper-ZIP-Creation-Instructions)
 * [Adding Wallpaper Packs](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Adding-wallpaper-packs)
 
 ## dashboard (layers) resources
 
 * [Home (GitHub Repo)](https://github.com/nicholaschum/ProjektDashboard/tree/layers)
-* [Color Switcher](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Color-Switcher-Instructions)
-* [Contextual Header Swapper ZIP Creation Instructions](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Contextual-Header-Swapper-Instructions)
-* [Contextual Header Importer (with template)](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Contextual-Header-Importer-Instructions)
+* [Color Switcher Usage Instructions](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Color-Switcher-Instructions)
+* [Contextual Header Swapper Usage Instructions](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Contextual-Header-Swapper-Instructions)
+* [Contextual Header Importer (ZIP Creation Instructions)](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Contextual-Header-Swapper-ZIP-Creation-Instructions)
 * [Adding Wallpaper Packs](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Adding-wallpaper-packs)
