@@ -66,3 +66,17 @@ There are indeed other values for Settings that gets themed, but it adds them in
 ## SystemUI Tweaks
 
 You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/com.android.systemui/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
+
+## Adding Theme Ready Google Apps Support within your theme
+
+### Supported Theme Ready Gapps by TBO @daveyannihilation, @djdarkknight96, @Train88
+- Google Plus (themable.google.plus)
+- Google App (themable.google.app)
+- Gmail (themable.gmail)
+- Youtube (themable.youtube)
+- Play Store (themable.vending)
+- Hangouts (themable.hangouts)
+- Google Photos (themable.google.photos)
+
+- All you have to do is create a duplicate overlay for e.g. com.google.android.apps.plus, and add Theme Ready tweaks into the duplicated overlay folder, then name it accordingly to the list above, for example, themable.google.plus.
+
