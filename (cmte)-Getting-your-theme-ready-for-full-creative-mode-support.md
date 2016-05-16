@@ -32,6 +32,8 @@
 		<color name="creative_mode_qs_tile_text">@android:color/white</color>
 		<color name="creative_mode_notification_background">#e6212021</color>
 
+- To glance at what kind of commons folder I use (coined the cdt base activator), please click this link: https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res
+
 ## Framework Tweaks
 
 You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/android/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
