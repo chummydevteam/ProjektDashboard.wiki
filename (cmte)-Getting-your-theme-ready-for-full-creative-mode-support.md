@@ -2,6 +2,8 @@
 
 - So how does this all work? If you are an experienced themer, by now you should know that there is something called a commons framework that allows themers to have a unified package to call from, without repeating values. For example, you can call a value @*common:color/theme_color, from a package like com.android.systemui, and it can also be called from any other package. To set your theme up with dashboard, you must have these values in a values-v1 folder in /assets/overlays/common/res/values-v1/ in any file, as dashboard will use a higher level API to override your values.
 
+- I have named the creative mode values to represent exactly what works where under what feature for dashboard. Note: YOU DON'T HAVE TO ADD ALL OF THESE if you don't want to. 
+
 	<!--Framework Modifications-->
 
 		<color name="creative_mode_accent">@android:color/white</color>
