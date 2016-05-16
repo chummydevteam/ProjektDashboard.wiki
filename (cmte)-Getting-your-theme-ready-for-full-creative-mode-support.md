@@ -46,6 +46,8 @@ Please note, main_color and main_color_dark are your actionbar colors, colorPrim
 
 ## Settings Tweaks
 
+![](http://i.imgur.com/ZPjQrnI.png)
+
 You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/com.android.settings/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
 
 Please note that if you want to add support for tintable Settings icon colors, you must structure EACH drawable in this way (e.g. ic_settings_storage.png from the normal AOSP system) -> ic_settings_storage.xml -> ic_settings_storage_your_name.png so the XML will take priority with the tint.
