@@ -5,6 +5,8 @@
 * [SystemUI Tweaks](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Getting-your-theme-ready-for-full-creative-mode-support#systemui-tweaks)
 * [Adding Theme Ready Overlays in conjunction with Stock Overlays](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Getting-your-theme-ready-for-full-creative-mode-support#adding-theme-ready-google-apps-support-within-your-theme)
 
+![](http://i.imgur.com/JG3yLxb.png)
+
 
 ## Important Commons Tweaks
 
