@@ -38,8 +38,8 @@ You can take a look at how things are referenced here (https://github.com/nichol
 
 Please note, main_color and main_color_dark are your actionbar colors, colorPrimary and colorPrimaryDark, respectfully.
 
-		<color name="creative_mode_main_color">#ff212021</color>
-                <color name="creative_mode_main_color_dark">#ff212021</color>
+    <color name="creative_mode_main_color">#ff212021</color>
+    <color name="creative_mode_main_color_dark">#ff212021</color>
 
 
 ## Settings Tweaks
@@ -57,3 +57,10 @@ A normal tinted icon would look like this:
         android:tint="@*common:color/creative_mode_settings_icon_tint"/>
 
 So you can see that the tint is overriding the ic_settings_storage_cdt drawable. Again, if your design is something like JayRod's BSC with Chrome accents and you don't want Settings icons to be tinted, that's perfectly fine, if the user picks a tint color, it won't break the theme in any way once it is built.
+
+There are indeed other values for Settings that gets themed, but it adds them in their usual spot, for example the color value "system_accent_color" is added into the values-v10 to values-v12 folder, so I would please ask for you if you want to keep this option open, to not use any values above these API folders.
+
+
+## SystemUI Tweaks
+
+You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/com.android.systemui/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
