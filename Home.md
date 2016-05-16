@@ -7,7 +7,15 @@
 
 ## dashboard (cmte) resources
 
-* [Home](https://github.com/nicholaschum/ProjektDashboard/wiki)
+* [Home (GitHub Repo)](https://github.com/nicholaschum/ProjektDashboard/)
+* [Getting your theme ready for full creative mode support](/mbostock/d3/wiki/Gallery)
+* [Contextual Header Swapper](/mbostock/d3/wiki/Gallery)
+* [Contextual Header Importer (with template)](/mbostock/d3/wiki/Tutorials)
+* [Adding Wallpaper Packs](/mbostock/d3/wiki/API-Reference)
+
+## dashboard (layers) resources
+
+* [Home (GitHub Repo)](https://github.com/nicholaschum/ProjektDashboard/tree/layers)
 * [Contextual Header Swapper](/mbostock/d3/wiki/Gallery)
 * [Contextual Header Importer (with template)](/mbostock/d3/wiki/Tutorials)
 * [Adding Wallpaper Packs](/mbostock/d3/wiki/API-Reference)
