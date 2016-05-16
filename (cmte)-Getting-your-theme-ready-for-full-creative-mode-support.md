@@ -69,7 +69,9 @@ You can take a look at how things are referenced here (https://github.com/nichol
 
 ## Adding Theme Ready Google Apps Support within your theme
 
-### Supported Theme Ready Gapps by TBO @daveyannihilation, @djdarkknight96, @Train88
+- All you have to do is create a duplicate overlay for e.g. com.google.android.apps.plus, and add Theme Ready tweaks into the duplicated overlay folder, then name it accordingly to the list above, for example, themable.google.plus.
+
+#### Supported Theme Ready Gapps by TBO @daveyannihilation, @djdarkknight96, @Train88
 - Google Plus (themable.google.plus)
 - Google App (themable.google.app)
 - Gmail (themable.gmail)
@@ -77,6 +79,3 @@ You can take a look at how things are referenced here (https://github.com/nichol
 - Play Store (themable.vending)
 - Hangouts (themable.hangouts)
 - Google Photos (themable.google.photos)
-
-- All you have to do is create a duplicate overlay for e.g. com.google.android.apps.plus, and add Theme Ready tweaks into the duplicated overlay folder, then name it accordingly to the list above, for example, themable.google.plus.
-
