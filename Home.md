@@ -16,6 +16,6 @@
 ## dashboard (layers) resources
 
 * [Home (GitHub Repo)](https://github.com/nicholaschum/ProjektDashboard/tree/layers)
-* [Contextual Header Swapper](/mbostock/d3/wiki/Gallery)
-* [Contextual Header Importer (with template)](/mbostock/d3/wiki/Tutorials)
-* [Adding Wallpaper Packs](/mbostock/d3/wiki/API-Reference)
+* [Contextual Header Swapper](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Contextual-Header-Swapper-Instructions)
+* [Contextual Header Importer (with template)](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Contextual-Header-Importer-Instructions)
+* [Adding Wallpaper Packs](https://github.com/nicholaschum/ProjektDashboard/wiki/(layers)-Adding-wallpaper-packs)
