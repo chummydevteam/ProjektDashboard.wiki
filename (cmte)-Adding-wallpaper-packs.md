@@ -6,7 +6,7 @@ Wallpaper packs are links to JSON files to a showcase of your own wallpapers. At
 
 This is how a typical JSON looks like. As you can see it is pretty much self explanatory for "author", "url" and "name" - but PLEASE use http://imgur.com for image links, and ONLY direct links will work. 
 
-Finally, 
+This file MUST be uploaded to http://pastebin.com and MUST be set to NEVER EXPIRE. From now on this file is YOURS and you will add your own wallpapers inside.
 
     {
     "wallpapers":
@@ -23,3 +23,5 @@ Finally,
             }
         ]
     }
+
+Finally, please check the file for lint, meaning check the file structure and whether it forms a valid JSON output. This site allows you to paste your JSON code inside to validate it: http://jsonlint.com/
