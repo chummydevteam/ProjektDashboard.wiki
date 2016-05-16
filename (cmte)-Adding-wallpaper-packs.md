@@ -4,7 +4,8 @@ In this tutorial I will be explaining how to create wallpaper packs for use with
 
 Wallpaper packs are links to JSON files to a showcase of your own wallpapers. At the end of this tutorial, you will pass the link to Nicholas and he will add them into the database.
 
-{
+
+    {
 "wallpapers":
     [
         {
