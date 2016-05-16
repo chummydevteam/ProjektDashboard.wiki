@@ -5,9 +5,6 @@
 * [SystemUI Tweaks](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Getting-your-theme-ready-for-full-creative-mode-support#systemui-tweaks)
 * [Adding Theme Ready Overlays in conjunction with Stock Overlays](https://github.com/nicholaschum/ProjektDashboard/wiki/(cmte)-Getting-your-theme-ready-for-full-creative-mode-support#adding-theme-ready-google-apps-support-within-your-theme)
 
-![](http://i.imgur.com/JG3yLxb.png)
-
-
 ## Important Commons Tweaks
 
 - So how does this all work? If you are an experienced themer, by now you should know that there is something called a commons framework that allows themers to have a unified package to call from, without repeating values. For example, you can call a value @*common:color/theme_color, from a package like com.android.systemui, and it can also be called from any other package. To set your theme up with dashboard, you must have these values in a values-v1 folder in /assets/overlays/common/res/values-v1/ in any file, as dashboard will use a higher level API to override your values.
@@ -46,6 +43,8 @@
 
 ## Framework Tweaks
 
+![](http://i.imgur.com/LaXUrGf.png)
+
 You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/android/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
 
 Please note, main_color and main_color_dark are your actionbar colors, colorPrimary and colorPrimaryDark, respectfully.
@@ -55,6 +54,8 @@ Please note, main_color and main_color_dark are your actionbar colors, colorPrim
 
 
 ## Settings Tweaks
+
+![](http://i.imgur.com/zPPivqp.png)
 
 ![](http://i.imgur.com/ZPjQrnI.png)
 
@@ -77,9 +78,13 @@ There are indeed other values for Settings that gets themed, but it adds them in
 
 ## SystemUI Tweaks
 
+![](http://i.imgur.com/aZQGMdm.png)
+
 You can take a look at how things are referenced here (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/com.android.systemui/res) in accordance to my commons framework folder (https://github.com/nicholaschum/ProjektDashboard/tree/cmte/sample-theme/common/res), which ultimately gets linked back to the creative values.
 
 ## Adding Theme Ready Google Apps Support within your theme
+
+![](http://i.imgur.com/JG3yLxb.png)
 
 ![](http://i.imgur.com/DeHUWEd.png)
 
